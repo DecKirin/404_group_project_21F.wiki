@@ -1,9 +1,8 @@
 ** Product Backlog
-The belowing records the progress by the deadline of Project Part4
 
 |Description|Complete Statues|
-|As an author I want to make public posts.| Not Completed |
-|As an author I want to edit public posts.| Not Completed |
+|As an author I want to make public posts.|Not Completed|
+|As an author I want to edit public posts.|Not Completed|
 |As an author, posts I create can link to images| Not Completed |
 |As a server admin, images can be hosted on my server.| Not Completed |
 |As an author, posts I create can be private to another author| Not Completed |
