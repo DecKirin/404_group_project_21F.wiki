@@ -37,8 +37,8 @@
 |As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.| Completed |
 |As an author, I want to know if I have friend requests.| Completed |
 |As an author I should be able to browse the public posts of everyone| Completed |
-|As a server admin, I want to be able to add nodes to share with| Not Completed |
-|As a server admin, I want to be able to remove nodes and stop sharing with them.| Not Completed |
+|As a server admin, I want to be able to add nodes to share with| Completed |
+|As a server admin, I want to be able to remove nodes and stop sharing with them.| Completed |
 |As a server admin, I can limit nodes connecting to me via authentication.| Not Completed |
 |As a server admin, node to node connections can be authenticated with HTTP Basic Auth| Not Completed |
 |As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| Not Completed |
