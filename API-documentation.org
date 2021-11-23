@@ -297,3 +297,104 @@
     }
 ]
       #+END_SRC
+
+
+*** Inbox
+    - URL: ://service/api/author/{AUTHOR_ID}/inbox/
+      - GET: get a list of inbox belong to current author
+      - POST: send a inbox json message(friend request/like/private post/friend post)
+    - Example: GET /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/inbox/
+      #+BEGIN_SRC json
+{
+    "type": "inbox",
+    "author_id": "b6603028-ac3d-4993-befe-46c3a043b97a",
+    "items": [
+        {
+            "type": "follow",
+            "sender": {
+                "type": "author",
+                "id": "5aaf0f78-2903-4d1c-a945-52d5c8532ed8",
+                "username": "author111",
+                "profile_image": "",
+                "email": "author111@111.com",
+                "first_name": "auth",
+                "last_name": "or111",
+                "github": "",
+                "host": "127.0.0.1:8000",
+                "api_url": "http://127.0.0.1:8000/api/author/5aaf0f78-2903-4d1c-a945-52d5c8532ed8/"
+            },
+            "receiver": {
+                "type": "author",
+                "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
+                "username": "XZPshaw",
+                "profile_image": "",
+                "email": "zepeng@zepeng.ca",
+                "first_name": "zepeng",
+                "last_name": "xiao",
+                "github": "",
+                "host": "127.0.0.1:8000",
+                "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
+            }
+        },
+        {
+            "type": "follow",
+            "sender": {
+                "type": "author",
+                "id": "dd91d953-82c7-4639-b006-ef951c54b6f2",
+                "username": "localtest",
+                "profile_image": "",
+                "email": "123456@123.com",
+                "first_name": "local",
+                "last_name": "test",
+                "github": "",
+                "host": "127.0.0.1:8000",
+                "api_url": "http://127.0.0.1:8000/api/author/dd91d953-82c7-4639-b006-ef951c54b6f2/"
+            },
+            "receiver": {
+                "type": "author",
+                "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
+                "username": "XZPshaw",
+                "profile_image": "",
+                "email": "zepeng@zepeng.ca",
+                "first_name": "zepeng",
+                "last_name": "xiao",
+                "github": "",
+                "host": "127.0.0.1:8000",
+                "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
+            }
+        }
+    ]
+}
+      #+END_SRC
+
+
+    - Example: POST /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/inbox/
+      #+BEGIN_SRC json
+{
+  "type": "follow",
+  "sender": {
+    "type": "author",
+    "id": "dd91d953-82c7-4639-b006-ef951c54b6f2",
+    "username": "localtest",
+    "profile_image": "",
+    "email": "123456@123.com",
+    "first_name": "local",
+    "last_name": "test",
+    "github": "",
+    "host": "127.0.0.1:8000",
+    "api_url": "http://127.0.0.1:8000/api/author/dd91d953-82c7-4639-b006-ef951c54b6f2/"
+  },
+  "receiver": {
+    "type": "author",
+    "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
+    "username": "XZPshaw",
+    "profile_image": "",
+    "email": "zepeng@zepeng.ca",
+    "first_name": "zepeng",
+    "last_name": "xiao",
+    "github": "",
+    "host": "127.0.0.1:8000",
+    "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
+  }
+}
+      #+END_SRC
