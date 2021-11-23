@@ -157,8 +157,6 @@
 *** Posts
     - URL: ://service/api/author/{AUTHOR_ID}/posts/
       - GET: get a list of posts posted by the author
-    - URL: ://service/author/{AUTHOR_ID}/posts/{POST_ID} 
-      - GET check a post
     - Example: GET /api/author/53e061a9-d963-4565-9c70-6f7fc4095712/posts
       #+BEGIN_SRC json
 [
@@ -191,6 +189,111 @@
         "image": "/media/post_image/v2-f3d09f2930406c4c186d8fcf4e4d612d_r.jpg",
         "comments": [],
         "api_url": "https://cmput404fall21g11.herokuapp.com/api/author/6e2fd46a-d64c-4f4c-9aca-bfa495a32533/posts/8d3e2a2a9ada4be4af85a0246e6c0034/"
+    }
+]
+      #+END_SRC
+
+    - URL: ://service/api/author/{AUTHOR_ID}/posts/{POST_ID}
+      - GET: get all public posts on the our server
+    - Example: GET /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/62f65e7a5d1542849f6abfd8e0d6bbcb/
+      #+BEGIN_SRC json
+{
+    "type": "post",
+    "id": "62f65e7a5d1542849f6abfd8e0d6bbcb",
+    "contentType": "text/plain",
+    "title": "asdssss",
+    "source": "http://127.0.0.1:8000/newpost/",
+    "origin": "http://127.0.0.1:8000/newpost/",
+    "description": "aaaaaaaaaa",
+    "content": "aaaaaaaaaaa",
+    "author": {
+        "type": "author",
+        "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
+        "username": "XZPshaw",
+        "profile_image": "",
+        "email": "zepeng@zepeng.ca",
+        "first_name": "zepeng",
+        "last_name": "xiao",
+        "github": "",
+        "host": "127.0.0.1:8000",
+        "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
+    },
+    "categories": "['aaaaaaaa']",
+    "count": 0,
+    "published": "2021-11-23T03:04:04.006848Z",
+    "updated": "2021-11-23T03:04:04.006848Z",
+    "visibility": 1,
+    "image": "/media/post_image/IMG_20180830_201246_HHT_02t1Ho2.jpg",
+    "comments": [],
+    "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/62f65e7a5d1542849f6abfd8e0d6bbcb/"
+}
+      #+END_SRC
+
+
+    - URL: ://service/api/posts/
+      - GET: get all public posts on the our server
+    - Example: GET /api/posts/
+      #+BEGIN_SRC json
+[
+    {
+        "type": "post",
+        "id": "75e8b6e07a1043ab8f919116e415a0d5",
+        "contentType": "text/plain",
+        "title": "a local post on 127.0.01:800",
+        "source": "http://127.0.0.1:8000/newpost/",
+        "origin": "http://127.0.0.1:8000/newpost/",
+        "description": "This is a local post on 127.0.01:800",
+        "content": "This is a local post on 127.0.01:800",
+        "author": {
+            "type": "author",
+            "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
+            "username": "XZPshaw",
+            "profile_image": "",
+            "email": "zepeng@zepeng.ca",
+            "first_name": "zepeng",
+            "last_name": "xiao",
+            "github": "",
+            "host": "127.0.0.1:8000",
+            "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
+        },
+        "categories": "['local', 'test']",
+        "count": 0,
+        "published": "2021-11-23T14:30:42.339316Z",
+        "updated": "2021-11-23T14:30:42.339316Z",
+        "visibility": 1,
+        "image": "/media/post_image/IMG_20180814_153428.jpg",
+        "comments": [],
+        "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/75e8b6e07a1043ab8f919116e415a0d5/"
+    },
+    {
+        "type": "post",
+        "id": "62f65e7a5d1542849f6abfd8e0d6bbcb",
+        "contentType": "text/plain",
+        "title": "asdssss",
+        "source": "http://127.0.0.1:8000/newpost/",
+        "origin": "http://127.0.0.1:8000/newpost/",
+        "description": "aaaaaaaaaa",
+        "content": "aaaaaaaaaaa",
+        "author": {
+            "type": "author",
+            "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
+            "username": "XZPshaw",
+            "profile_image": "",
+            "email": "zepeng@zepeng.ca",
+            "first_name": "zepeng",
+            "last_name": "xiao",
+            "github": "",
+            "host": "127.0.0.1:8000",
+            "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
+        },
+        "categories": "['aaaaaaaa']",
+        "count": 0,
+        "published": "2021-11-23T03:04:04.006848Z",
+        "updated": "2021-11-23T03:04:04.006848Z",
+        "visibility": 1,
+        "image": "/media/post_image/IMG_20180830_201246_HHT_02t1Ho2.jpg",
+        "comments": [],
+        "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/62f65e7a5d1542849f6abfd8e0d6bbcb/"
     }
 ]
       #+END_SRC
