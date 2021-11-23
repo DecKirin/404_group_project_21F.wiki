@@ -194,7 +194,7 @@
       #+END_SRC
 
     - URL: ://service/api/author/{AUTHOR_ID}/posts/{POST_ID}
-      - GET: get all public posts on the our server
+      - GET: get A single post by its id
     - Example: GET /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/62f65e7a5d1542849f6abfd8e0d6bbcb/
       #+BEGIN_SRC json
 {
