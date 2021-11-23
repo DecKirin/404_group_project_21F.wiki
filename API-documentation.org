@@ -6,16 +6,16 @@
          - page: how many pages
          - size: how big is a page
     - Example query: GET ://service/api/authors?page=1&size=2 
-      - Gets the 5 authors, authors 1 to 2.
+      - Gets the 2 authors, authors 1 to 2.
     - Example: GET /api/authors/?size=2&page=1
       #+BEGIN_SRC json
 [
     {
         "type": "author",
-        "id": "7a620ad7-2979-41fa-85cc-a55ff5bbd4ff",
+        "id": "027369ef-db82-4f50-ae89-ffa1074e0f5f",
         "username": "admin",
         "profile_image": "",
-        "email": "zepeng@ualberta.ca",
+        "email": "admin@admin.com",
         "first_name": "",
         "last_name": "",
         "github": "",
@@ -24,15 +24,15 @@
     },
     {
         "type": "author",
-        "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
-        "username": "XZPshaw",
+        "id": "6e2fd46a-d64c-4f4c-9aca-bfa495a32533",
+        "username": "test1",
         "profile_image": "",
-        "email": "zepeng@zepeng.ca",
-        "first_name": "zepeng",
-        "last_name": "xiao",
+        "email": "test1@test.com",
+        "first_name": "test1",
+        "last_name": "test",
         "github": "",
-        "host": "127.0.0.1:8000",
-        "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
+        "host": "cmput404fall21g11.herokuapp.com",
+        "api_url": "https://cmput404fall21g11.herokuapp.com/api/author/6e2fd46a-d64c-4f4c-9aca-bfa495a32533/"
     }
 ]
       #+END_SRC
@@ -41,19 +41,19 @@
     - URL: ://service/api/author/{AUTHOR_ID}/
       - GET: retrieve their profile
       - POST: update profile
-    - Example:GET /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/
+    - Example:GET /api/author/6e2fd46a-d64c-4f4c-9aca-bfa495a32533/
       #+BEGIN_SRC json
 {
     "type": "author",
-    "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
-    "username": "XZPshaw",
+    "id": "6e2fd46a-d64c-4f4c-9aca-bfa495a32533",
+    "username": "test1",
     "profile_image": "",
-    "email": "zepeng@zepeng.ca",
-    "first_name": "zepeng",
-    "last_name": "xiao",
+    "email": "test1@test.com",
+    "first_name": "test1",
+    "last_name": "test",
     "github": "",
-    "host": "127.0.0.1:8000",
-    "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
+    "host": "cmput404fall21g11.herokuapp.com",
+    "api_url": "https://cmput404fall21g11.herokuapp.com/api/author/6e2fd46a-d64c-4f4c-9aca-bfa495a32533/"
 }
       #+END_SRC
 *** Followers
