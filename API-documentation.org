@@ -59,10 +59,6 @@
 *** Followers
     - URL: ://service/api/author/{AUTHOR_ID}/followers/
       - GET: get a list of authors who are their followers
-    - URL: ://service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}     #!!!!!not implemented yet
-      - DELETE: remove a follower
-      - PUT: Add a follower (must be authenticated)
-      - GET check if follower
     - Example: GET /api/author/53e061a9-d963-4565-9c70-6f7fc4095712/followers
       #+BEGIN_SRC json
 [
@@ -91,8 +87,6 @@
     - URL: ://service/api/author/{AUTHOR_ID}/follows/
       - GET: get a list of authors who this author is following
     - URL: ://service/author/{AUTHOR_ID}/follows/{FOREIGN_AUTHOR_ID}     #!!!!!not implemented yet
-      - DELETE: remove a following
-      - PUT: Add a following(must be authenticated)
       - GET check if following
     - Example: GET /api/author/53e061a9-d963-4565-9c70-6f7fc4095712/follows
 
@@ -133,8 +127,6 @@
     - URL: ://service/api/author/{AUTHOR_ID}/friends/
       - GET: get a list of authors who are their friends
     - URL: ://service/author/{AUTHOR_ID}/friends/{FOREIGN_AUTHOR_ID}     #!!!!not implemented yet
-      - DELETE: remove a friend
-      - PUT: Add a friend(must be authenticated)
       - GET check if friend
     - Example: GET /api/author/53e061a9-d963-4565-9c70-6f7fc4095712/friends
       #+BEGIN_SRC json
