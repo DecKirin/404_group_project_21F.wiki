@@ -57,7 +57,7 @@
 }
       #+END_SRC
 *** Followers
-    - URL: ://service/api/author/{AUTHOR_ID}/followers
+    - URL: ://service/api/author/{AUTHOR_ID}/followers/
       - GET: get a list of authors who are their followers
     - URL: ://service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}     #!!!!!not implemented yet
       - DELETE: remove a follower
@@ -88,7 +88,7 @@
       #+END_SRC
    
 *** Follows
-    - URL: ://service/api/author/{AUTHOR_ID}/follows
+    - URL: ://service/api/author/{AUTHOR_ID}/follows/
       - GET: get a list of authors who this author is following
     - URL: ://service/author/{AUTHOR_ID}/follows/{FOREIGN_AUTHOR_ID}     #!!!!!not implemented yet
       - DELETE: remove a following
@@ -130,7 +130,7 @@
 
 
 *** Friends
-    - URL: ://service/api/author/{AUTHOR_ID}/friends
+    - URL: ://service/api/author/{AUTHOR_ID}/friends/
       - GET: get a list of authors who are their friends
     - URL: ://service/author/{AUTHOR_ID}/friends/{FOREIGN_AUTHOR_ID}     #!!!!not implemented yet
       - DELETE: remove a friend
@@ -156,6 +156,49 @@
         "first_name": "",
         "last_name": "",
         "github": ""
+    }
+]
+      #+END_SRC
+
+
+
+*** Posts
+    - URL: ://service/api/author/{AUTHOR_ID}/posts/
+      - GET: get a list of posts posted by the author
+    - URL: ://service/author/{AUTHOR_ID}/posts/{POST_ID} 
+      - GET check a post
+    - Example: GET /api/author/53e061a9-d963-4565-9c70-6f7fc4095712/posts
+      #+BEGIN_SRC json
+[
+    {
+        "type": "post",
+        "id": "8d3e2a2a9ada4be4af85a0246e6c0034",
+        "contentType": "text/plain",
+        "title": "Public post with pic",
+        "source": "https://cmput404fall21g11.herokuapp.com/newpost/",
+        "origin": "https://cmput404fall21g11.herokuapp.com/newpost/",
+        "description": "this is a public post with pic",
+        "content": "image test",
+        "author": {
+            "type": "author",
+            "id": "6e2fd46a-d64c-4f4c-9aca-bfa495a32533",
+            "username": "test1",
+            "profile_image": "",
+            "email": "test1@test.com",
+            "first_name": "test1",
+            "last_name": "test",
+            "github": "",
+            "host": "cmput404fall21g11.herokuapp.com",
+            "api_url": "https://cmput404fall21g11.herokuapp.com/api/author/6e2fd46a-d64c-4f4c-9aca-bfa495a32533/"
+        },
+        "categories": "['Image test']",
+        "count": 0,
+        "published": "2021-11-23T05:10:42.717728Z",
+        "updated": "2021-11-23T05:10:42.717750Z",
+        "visibility": 1,
+        "image": "/media/post_image/v2-f3d09f2930406c4c186d8fcf4e4d612d_r.jpg",
+        "comments": [],
+        "api_url": "https://cmput404fall21g11.herokuapp.com/api/author/6e2fd46a-d64c-4f4c-9aca-bfa495a32533/posts/8d3e2a2a9ada4be4af85a0246e6c0034/"
     }
 ]
       #+END_SRC
