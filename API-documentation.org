@@ -9,45 +9,51 @@
       - Gets the 5 authors, authors 1 to 2.
     - Example: GET /api/authors/?size=2&page=1
       #+BEGIN_SRC json
-      {
-          "type": "authors",      
-          "items":[
-              {
-                  "type":"author",
-                  "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-                  "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-                  "host":"http://127.0.0.1:5454/",
-                  "displayName":"Greg Johnson",
-                  "github": "http://github.com/gjohnson",
-                  "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
-              },
-              {
-                  "type":"author",
-                  "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-                  "host":"http://127.0.0.1:5454/",
-                  "displayName":"Lara Croft",
-                  "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-                  "github": "http://github.com/laracroft",
-                  "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
-              }
-          ]
-      }
+[
+    {
+        "type": "author",
+        "id": "7a620ad7-2979-41fa-85cc-a55ff5bbd4ff",
+        "username": "admin",
+        "profile_image": "",
+        "email": "zepeng@ualberta.ca",
+        "first_name": "",
+        "last_name": "",
+        "github": "",
+        "host": "",
+        "api_url": ""
+    },
+    {
+        "type": "author",
+        "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
+        "username": "XZPshaw",
+        "profile_image": "",
+        "email": "zepeng@zepeng.ca",
+        "first_name": "zepeng",
+        "last_name": "xiao",
+        "github": "",
+        "host": "127.0.0.1:8000",
+        "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
+    }
+]
       #+END_SRC
 
 *** Author
     - URL: ://service/api/author/{AUTHOR_ID}/
       - GET: retrieve their profile
       - POST: update profile
-    - Example:GET /api/author/53e061a9-d963-4565-9c70-6f7fc4095712/
+    - Example:GET /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/
       #+BEGIN_SRC json
 {
-    "id": "53e061a9-d963-4565-9c70-6f7fc4095712",
+    "type": "author",
+    "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
     "username": "XZPshaw",
     "profile_image": "",
-    "email": "123123123@123.com",
-    "first_name": "Ze",
-    "last_name": "Xiao",
-    "github": "https://github.com/zqq66"
+    "email": "zepeng@zepeng.ca",
+    "first_name": "zepeng",
+    "last_name": "xiao",
+    "github": "",
+    "host": "127.0.0.1:8000",
+    "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
 }
       #+END_SRC
 *** Followers
