@@ -193,42 +193,6 @@
 ]
       #+END_SRC
 
-    - URL: ://service/api/author/{AUTHOR_ID}/posts/{POST_ID}
-      - GET: get A single post by its id
-    - Example: GET /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/62f65e7a5d1542849f6abfd8e0d6bbcb/
-      #+BEGIN_SRC json
-{
-    "type": "post",
-    "id": "62f65e7a5d1542849f6abfd8e0d6bbcb",
-    "contentType": "text/plain",
-    "title": "asdssss",
-    "source": "http://127.0.0.1:8000/newpost/",
-    "origin": "http://127.0.0.1:8000/newpost/",
-    "description": "aaaaaaaaaa",
-    "content": "aaaaaaaaaaa",
-    "author": {
-        "type": "author",
-        "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
-        "username": "XZPshaw",
-        "profile_image": "",
-        "email": "zepeng@zepeng.ca",
-        "first_name": "zepeng",
-        "last_name": "xiao",
-        "github": "",
-        "host": "127.0.0.1:8000",
-        "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
-    },
-    "categories": "['aaaaaaaa']",
-    "count": 0,
-    "published": "2021-11-23T03:04:04.006848Z",
-    "updated": "2021-11-23T03:04:04.006848Z",
-    "visibility": 1,
-    "image": "/media/post_image/IMG_20180830_201246_HHT_02t1Ho2.jpg",
-    "comments": [],
-    "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/62f65e7a5d1542849f6abfd8e0d6bbcb/"
-}
-      #+END_SRC
-
 
     - URL: ://service/api/posts/
       - GET: get all public posts on the our server
@@ -297,7 +261,69 @@
     }
 ]
       #+END_SRC
+*** Post
+    - URL: ://service/api/author/{AUTHOR_ID}/posts/{POST_ID}
+      - GET: get A single post by its id
+    - Example: GET /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/62f65e7a5d1542849f6abfd8e0d6bbcb/
+      #+BEGIN_SRC json
+{
+    "type": "post",
+    "id": "62f65e7a5d1542849f6abfd8e0d6bbcb",
+    "contentType": "text/plain",
+    "title": "asdssss",
+    "source": "http://127.0.0.1:8000/newpost/",
+    "origin": "http://127.0.0.1:8000/newpost/",
+    "description": "aaaaaaaaaa",
+    "content": "aaaaaaaaaaa",
+    "author": {
+        "type": "author",
+        "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
+        "username": "XZPshaw",
+        "profile_image": "",
+        "email": "zepeng@zepeng.ca",
+        "first_name": "zepeng",
+        "last_name": "xiao",
+        "github": "",
+        "host": "127.0.0.1:8000",
+        "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
+    },
+    "categories": "['aaaaaaaa']",
+    "count": 0,
+    "published": "2021-11-23T03:04:04.006848Z",
+    "updated": "2021-11-23T03:04:04.006848Z",
+    "visibility": 1,
+    "image": "/media/post_image/IMG_20180830_201246_HHT_02t1Ho2.jpg",
+    "comments": [],
+    "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/62f65e7a5d1542849f6abfd8e0d6bbcb/"
+}
+      #+END_SRC
 
+*** Comments
+    - URL: ://service/api/author/{AUTHOR_ID}/posts/{POST_ID}/comments/
+      - GET: get comments of a post 
+    - Example: GET /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/75e8b6e07a1043ab8f919116e415a0d5/comments/
+      #+BEGIN_SRC json
+[
+    {
+        "type": "comment",
+        "id_comment": "c9a03121-700d-4e2c-9fd0-220808783412",
+        "author": {
+            "type": "author",
+            "id": "dd91d953-82c7-4639-b006-ef951c54b6f2",
+            "username": "localtest",
+            "profile_image": "",
+            "email": "123456@123.com",
+            "first_name": "local",
+            "last_name": "test",
+            "github": "",
+            "host": "127.0.0.1:8000",
+            "api_url": "http://127.0.0.1:8000/api/author/dd91d953-82c7-4639-b006-ef951c54b6f2/"
+        },
+        "published": "2021-11-23T17:01:05.687800Z",
+        "comment_content": "hahahaha"
+    }
+]
+      #+END_SRC
 
 *** Inbox
     - URL: ://service/api/author/{AUTHOR_ID}/inbox/
