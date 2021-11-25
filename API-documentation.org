@@ -119,18 +119,18 @@
     "type": "follows",
     "items": [
         {
-            "type": "author",
-            "id": "e5e39531-c1a2-4353-9b03-e28e3c76c9ba",
-            "username": "XZPshaw",
-            "profile_image": "",
-            "email": "zepeng@1.com",
-            "first_name": "zepeng",
-            "last_name": "xiao",
-            "github": "",
-            "host": "127.0.0.1:8000",
-            "api_url": "http://127.0.0.1:8000/api/author/e5e39531-c1a2-4353-9b03-e28e3c76c9ba/"
-        }
-    ]
+                "type": "author",
+                "id": "e5e39531-c1a2-4353-9b03-e28e3c76c9ba",
+                "username": "XZPshaw",
+                "profile_image": "",
+                "email": "zepeng@1.com",
+                "first_name": "zepeng",
+                "last_name": "xiao",
+                "github": "",
+                "host": "127.0.0.1:8000",
+                "api_url": "http://127.0.0.1:8000/api/author/e5e39531-c1a2-4353-9b03-e28e3c76c9ba/"
+            }
+        ]
 }
       #+END_SRC
 
@@ -142,8 +142,10 @@
       - GET check if friend
     - Example: GET /api/author/53e061a9-d963-4565-9c70-6f7fc4095712/friends
       #+BEGIN_SRC json
-[
-    {
+{
+    "type": "friends",
+    "items":[
+        {
         "id": "35cde354-8efb-480d-a642-ef15770ecef8",
         "username": "second",
         "profile_image": "",
@@ -290,7 +292,7 @@
 }
       #+END_SRC
 *** Post
-    - URL: ://service/api/author/{AUTHOR_ID}/posts/{POST_ID}
+    - URL: ://service/api/author/{AUTHOR_ID}/posts/{POST_ID}/
       - GET: get A single post by its id
     - Example: GET /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/62f65e7a5d1542849f6abfd8e0d6bbcb/
       #+BEGIN_SRC json
@@ -358,7 +360,7 @@
       #+END_SRC
 
 *** Comment
-    - URL: ://service/api/author/{AUTHOR_ID}/posts/{POST_ID}/comments/{COMMENT_ID}
+    - URL: ://service/api/author/{AUTHOR_ID}/posts/{POST_ID}/comments/{COMMENT_ID}/
       - GET: get a single comment 
     - Example: GET /api/author/e5e39531-c1a2-4353-9b03-e28e3c76c9ba/posts/260757995bd04ba7b5726fb00b3e9d00/comments/66f95025-3ed0-4a2e-b32a-b65f215250d6/
 
