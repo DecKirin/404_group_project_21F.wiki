@@ -530,32 +530,87 @@
 
 
     - Example: POST /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/inbox/
+    - Expected POST request of follow/Friend request
       #+BEGIN_SRC json
 {
   "type": "follow",
   "sender": {
     "type": "author",
     "id": "dd91d953-82c7-4639-b006-ef951c54b6f2",
-    "username": "localtest",
+    "DisplayName": "localtest",
     "profile_image": "",
     "email": "123456@123.com",
     "first_name": "local",
     "last_name": "test",
     "github": "",
     "host": "127.0.0.1:8000",
-    "api_url": "http://127.0.0.1:8000/api/author/dd91d953-82c7-4639-b006-ef951c54b6f2/"
+    "url": "http://127.0.0.1:8000/api/author/dd91d953-82c7-4639-b006-ef951c54b6f2/"
   },
   "receiver": {
     "type": "author",
     "id": "b6603028-ac3d-4993-befe-46c3a043b97a",
-    "username": "XZPshaw",
-    "profile_image": "",
+    "displayName": "XZPshaw",
+    "profileImage": "",
     "email": "zepeng@zepeng.ca",
     "first_name": "zepeng",
     "last_name": "xiao",
     "github": "",
     "host": "127.0.0.1:8000",
-    "api_url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
+    "url": "http://127.0.0.1:8000/api/author/b6603028-ac3d-4993-befe-46c3a043b97a/"
   }
 }
+      #+END_SRC
+
+
+
+
+    - Expected POST request of like
+      #+BEGIN_SRC json
+{
+  "type": "like",
+  "author": {
+    "type": "author",
+    "id": "de2f816a-bfc2-4771-95f4-b7a5ffb12d08",
+    "displayName": "zjq",
+    "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/de2f816a-bfc2-4771-95f4-b7a5ffb12d08",
+    "host": "http://cmput404-team13-socialapp.herokuapp.com",
+    "github": ""
+	},
+  "object":"http://127.0.0.1:8000/api/author/c9d74237-c9cb-4f0d-89f3-aff31ea0f384/posts/a700e7a8c3314c878055f30d8f0ba1da/"
+}
+      #+END_SRC
+
+    - Expected POST request of private/friend post
+      #+BEGIN_SRC json
+
+{
+    "type": "post",
+    "id": "a700e7a8c3314c878055f30d8f0ba1da",
+    "contentType": "text/plain",
+    "title": "InboxAPITest",
+    "source": "http://127.0.0.1:8000/newpost/",
+    "origin": "http://127.0.0.1:8000/newpost/",
+    "description": "test",
+    "content": "come and test",
+    "author": {
+        "type": "author",
+        "id": "http://127.0.0.1:8000/api/author/c9d74237-c9cb-4f0d-89f3-aff31ea0f384/",
+        "uuid": "c9d74237-c9cb-4f0d-89f3-aff31ea0f384",
+        "displayName": "inboxTester",
+        "profileImage": "",
+        "email": "inbox@inbox.ca",
+        "github": "",
+        "host": "127.0.0.1:8000",
+        "url": "http://127.0.0.1:8000/api/author/c9d74237-c9cb-4f0d-89f3-aff31ea0f384/"
+    },
+    "categories": "['for fun']",
+    "count": 0,
+    "published": "2021-11-26T14:11:16.895694Z",
+    "updated": "2021-11-26T14:11:16.895694Z",
+    "visibility": "PRIVATE",
+    "image": "/media/post_image/IMG_20181227_153137.jpg",
+    "comments": [],
+    "url": "http://127.0.0.1:8000/api/author/c9d74237-c9cb-4f0d-89f3-aff31ea0f384/posts/a700e7a8c3314c878055f30d8f0ba1da/"
+}
+
       #+END_SRC
