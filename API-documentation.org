@@ -385,6 +385,22 @@
     ]
 }
       #+END_SRC
+    - URL: ://service/api/author/{AUTHOR_ID}/posts/{POST_ID}/comments/
+      - POST: create a comment by current author
+    - Example: POST /api/author/b6603028-ac3d-4993-befe-46c3a043b97a/posts/75e8b6e07a1043ab8f919116e415a0d5/comments/
+      #+BEGIN_SRC json
+{
+        "type": "comment",
+        "author": {
+            "type": "author",
+            "id": "df9b46d4-07cc-4c33-9568-3aa067fe214e",
+            "displayName": "liuhao"
+        },
+        "comment": "hello, aaa",
+        "contentType": "text/plain",
+    }
+      #+END_SRC
+
 
 *** Comment
     - URL: ://service/api/author/{AUTHOR_ID}/posts/{POST_ID}/comments/{COMMENT_ID}/
