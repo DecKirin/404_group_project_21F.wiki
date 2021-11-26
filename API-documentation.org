@@ -5,9 +5,9 @@
       - GET: retrieve all profiles on the server paginated
          - page: how many pages
          - size: how big is a page
-    - Example query: GET ://service/api/authors?page=1&size=2 
-      - Gets the 2 authors, authors 1 to 2.
-    - Example: GET /api/authors/?size=2&page=1
+    - Example query: GET ://service/api/authors?page=1&size=10 
+      - Gets the 2 authors, authors 1 to 10.
+    - Example: GET /api/authors/?size=10&page=1
       #+BEGIN_SRC json
 {
     "types": "authors",
@@ -114,22 +114,23 @@
 *** Followers
     - URL: ://service/api/author/{AUTHOR_ID}/followers/
       - GET: get a list of authors who are their followers
-    - Example: GET /api/author/53e061a9-d963-4565-9c70-6f7fc4095712/followers
+    - Example: GET /api/author/e5e39531-c1a2-4353-9b03-e28e3c76c9ba/followers/
+
       #+BEGIN_SRC json
 {
     "type": "followers",
     "items": [
-    {
-    "type": "author",
-    "id": "http://127.0.0.1:8000/api/author/e5e39531-c1a2-4353-9b03-e28e3c76c9ba/",
-    "uuid": "e5e39531-c1a2-4353-9b03-e28e3c76c9ba",
-    "displayName": "XZPshaw",
-    "profileImage": "",
-    "email": "zepeng@1.com",
-    "github": "https://github.com/XZPshaw",
-    "host": "127.0.0.1:8000",
-    "url": "http://127.0.0.1:8000/api/author/e5e39531-c1a2-4353-9b03-e28e3c76c9ba/"
-     }
+        {
+            "type": "author",
+            "id": "http://127.0.0.1:8000/api/author/71dfc13f-6006-4b06-afd0-6eb11c8cef53/",
+            "uuid": "71dfc13f-6006-4b06-afd0-6eb11c8cef53",
+            "displayName": "DecKirin",
+            "profileImage": "",
+            "email": "lxd199860@gmail.com",
+            "github": "",
+            "host": "127.0.0.1:8000",
+            "url": "http://127.0.0.1:8000/api/author/71dfc13f-6006-4b06-afd0-6eb11c8cef53/"
+        }
     ]
 }
       #+END_SRC
@@ -137,27 +138,24 @@
 *** Follows
     - URL: ://service/api/author/{AUTHOR_ID}/follows/
       - GET: get a list of authors who this author is following
-    - URL: ://service/author/{AUTHOR_ID}/follows/{FOREIGN_AUTHOR_ID}     #!!!!!not implemented yet
-      - GET check if following
-    - Example: GET /api/author/53e061a9-d963-4565-9c70-6f7fc4095712/follows
+    - Example: GET /api/author/e5e39531-c1a2-4353-9b03-e28e3c76c9ba/follows/
 
       #+BEGIN_SRC json
 {
     "type": "follows",
     "items": [
         {
-                "type": "author",
-                "id": "e5e39531-c1a2-4353-9b03-e28e3c76c9ba",
-                "username": "XZPshaw",
-                "profile_image": "",
-                "email": "zepeng@1.com",
-                "first_name": "zepeng",
-                "last_name": "xiao",
-                "github": "",
-                "host": "127.0.0.1:8000",
-                "api_url": "http://127.0.0.1:8000/api/author/e5e39531-c1a2-4353-9b03-e28e3c76c9ba/"
-            }
-        ]
+            "type": "author",
+            "id": "http://127.0.0.1:8000/api/author/71dfc13f-6006-4b06-afd0-6eb11c8cef53/",
+            "uuid": "71dfc13f-6006-4b06-afd0-6eb11c8cef53",
+            "displayName": "DecKirin",
+            "profileImage": "",
+            "email": "lxd199860@gmail.com",
+            "github": "",
+            "host": "127.0.0.1:8000",
+            "url": "http://127.0.0.1:8000/api/author/71dfc13f-6006-4b06-afd0-6eb11c8cef53/"
+        }
+    ]
 }
       #+END_SRC
 
@@ -165,32 +163,24 @@
 *** Friends
     - URL: ://service/api/author/{AUTHOR_ID}/friends/
       - GET: get a list of authors who are their friends
-    - URL: ://service/author/{AUTHOR_ID}/friends/{FOREIGN_AUTHOR_ID}     #!!!!not implemented yet
-      - GET check if friend
-    - Example: GET /api/author/53e061a9-d963-4565-9c70-6f7fc4095712/friends
+    - Example: GET /api/author/e5e39531-c1a2-4353-9b03-e28e3c76c9ba/friends/
       #+BEGIN_SRC json
 {
     "type": "friends",
-    "items":[
+    "items": [
         {
-        "id": "35cde354-8efb-480d-a642-ef15770ecef8",
-        "username": "second",
-        "profile_image": "",
-        "email": "second@test.com",
-        "first_name": "secondf",
-        "last_name": "secondl",
-        "github": ""
-    },
-    {
-        "id": "835c85b1-f28e-4e70-82bd-c1e93a0f75eb",
-        "username": "admin",
-        "profile_image": "",
-        "email": "zepeng@ualberta.ca",
-        "first_name": "",
-        "last_name": "",
-        "github": ""
-    }
-]
+            "type": "author",
+            "id": "http://127.0.0.1:8000/api/author/71dfc13f-6006-4b06-afd0-6eb11c8cef53/",
+            "uuid": "71dfc13f-6006-4b06-afd0-6eb11c8cef53",
+            "displayName": "DecKirin",
+            "profileImage": "",
+            "email": "lxd199860@gmail.com",
+            "github": "",
+            "host": "127.0.0.1:8000",
+            "url": "http://127.0.0.1:8000/api/author/71dfc13f-6006-4b06-afd0-6eb11c8cef53/"
+        }
+    ]
+}
       #+END_SRC
 
 
