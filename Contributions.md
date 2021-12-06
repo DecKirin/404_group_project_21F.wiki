@@ -14,11 +14,14 @@
 * Provide help on some other functions
 * Documentation of AJAX
 ## Junqi Zou
-* Like Post, comment Post, create post, edit post, delete post interface and function implementation
+* Like Post, comment local Post, create post, edit post, delete post interface and function implementation
 * Put Api method of Post
 * Share local and remote Post
 * Provide help on some other functions
-
+## Lyuyang Wang
+* Comment remote Post, create post, edit post, delete post interface and function implementation
+* ALL post AJAX implementation
+* Provide help on some other functions
 ## Qianqiu Zhang
 * Author's Follow, Follower Friends List
 * Befriend/Unbefriend to local and remote authors
