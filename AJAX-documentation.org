@@ -1,5 +1,3 @@
-* AJAX documentation
-
 We use AJAX for updating the uploading image,create/edit posts
 
 AJAX for uploading Images 
