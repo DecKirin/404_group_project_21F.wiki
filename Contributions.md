@@ -18,3 +18,10 @@
 * Put Api method of Post
 * Share local and remote Post
 * Provide help on some other functions
+
+## Qianqiu Zhang
+* Author's Follow, Follower Friends List
+* Befriend/Unbefriend to local and remote authors
+* Follow/UnFollow to local and remote authors
+* Api for followers
+* Provide help on some other functions
