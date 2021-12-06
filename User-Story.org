@@ -28,7 +28,7 @@
 |As a server admin, I want to be able add, modify, and remove authors.| Completed |
 |As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server| Completed |
 |As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.| Completed |
-|As a server admin, I want a restful interface for most operations| Not Completed |
+|As a server admin, I want a restful interface for most operations| Completed |
 |As an author, other authors cannot modify my public post| Completed |
 |As an author, other authors cannot modify my shared to friends post.| Completed |
 |As an author, I want to comment on posts that I can access| Completed |
