@@ -13,7 +13,7 @@
 |As an author, posts I make can be in CommonMark| Completed |
 |As an author, I want a consistent identity per server| Completed |
 |As a server admin, I want to host multiple authors on my server| Completed |
-|As a server admin, I want to share public images with users on other servers.| Not Completed |
+|As a server admin, I want to share public images with users on other servers.| Completed |
 |As an author, I want to pull in my github activity to my “stream”| Completed |
 |As an author, I want to post posts to my “stream”| Completed |
 |As an author, I want to delete my own public posts.| Completed |
@@ -30,7 +30,7 @@
 |As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.| Completed |
 |As a server admin, I want a restful interface for most operations| Not Completed |
 |As an author, other authors cannot modify my public post| Completed |
-|As an author, other authors cannot modify my shared to friends post.| Not Completed |
+|As an author, other authors cannot modify my shared to friends post.| Completed |
 |As an author, I want to comment on posts that I can access| Completed |
 |As an author, I want to like posts that I can access| Completed |
 |As an author, my server will know about my friends| Completed |
@@ -42,4 +42,4 @@
 |As a server admin, I can limit nodes connecting to me via authentication.| Completed |
 |As a server admin, node to node connections can be authenticated with HTTP Basic Auth| Completed |
 |As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| Completed |
-|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| Not Completed |
+|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| Completed |
