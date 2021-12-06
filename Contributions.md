@@ -25,6 +25,6 @@
 ## Qianqiu Zhang
 * Author's Follow, Follower Friends List
 * Befriend/Unbefriend to local and remote authors
-* Follow/UnFollow to local and remote authors
+* Send/Accept/Decline Friend Requests
 * Api for followers
 * Provide help on some other functions
