@@ -1,0 +1,120 @@
+* AJAX documentation
+
+We use AJAX for updating the uploading image,create/edit posts
+
+AJAX for uploading Images 
+
+#+BEGIN_SRC javascript
+        function upload_img() {
+            let formData = new FormData($("#img-form")[0]);
+            $.ajax({
+                url: "/newpost/",
+                type: 'POST',
+                data: formData,
+                dataType: "JSON",
+                contentType: false,
+                processData: false,
+                cache: false,
+                success: function (data) {
+                    if (data === 1) {
+                        alert("success");
+                    }else if (data === 0) {
+                        alert("fail");
+                    }
+                },
+                error: function (data) {
+                    console.log(data);
+                }
+            });
+        }
+#+END_SRC
+
+AJAX for edit/create posts
+#+BEGIN_SRC javascript
+     function edit_post() {
+        var title1 = $("#title").val();
+        var content_type1 = $("#content_type").val();
+        var description1 = $("#description").val();
+        var content1 = $("#content").val()
+        var categories1 =$("#categories").val()
+        if (title1.length<4 || title1.length>100 ){
+            Toast.fire({
+                target: document.getElementById('title'),
+                icon: 'info',
+                title: 'The length of title not satisfied'
+            });
+        }
+
+        else if (content_type1 != "text/plain" || content_type1 != "text/markdown"){
+            Toast.fire({
+                target: document.getElementById('content_type'),
+                icon: 'info',
+                title: 'The content type is not correct'
+            });
+        }
+
+        else if (description1.length<4 || description1.length>1000 ){
+            Toast.fire({
+                target: document.getElementById('description'),
+                icon: 'info',
+                title: 'The length of description not satisfied'
+            });
+        }
+
+        else if (content1.length<4 || content1.length>1000 ){
+            Toast.fire({
+                target: document.getElementById('content'),
+                icon: 'info',
+                title: 'The length of content not satisfied'
+            });
+        }
+
+        else if (categories1.length<4 || categories1.length>1000 ){
+            Toast.fire({
+                target: document.getElementById('categories'),
+                icon: 'info',
+                title: 'The length of categories not satisfied'
+            });
+        }
+
+        else{
+
+            var csrftoken = jQuery("[name=csrfmiddlewaretoken]").val();
+            $.ajax({
+                url: "/editpost/",
+                type: "POST",
+                headers: {'X-CSRFToken': csrftoken},
+                data: {
+                    title: $("#title").val(),
+                    content_type: $("#content_type").val(),
+                    description: $("#description").val(),
+                    content:$("#content").val(),
+                    categories:$("#categories").val()
+                },
+                success: function (da) {
+                    var data = eval(da)
+                    var code = data[0].code
+                    var msg = data[0].msg
+                    if (code == "200") {
+                        Toast.fire({
+                            icon: 'success',
+                            title: 'Make a new post'
+                        });
+                        window.location.href = '/editpost/'
+                    } else {
+                        Toast.fire({
+                            icon: 'error',
+                            title: msg
+                        });
+                    }
+                }
+            })
+        }
+    }
+#+END_SRC
+
+AJAX for new posts
+
+#+BEGIN_SRC javascript
+#+END_SRC
+
