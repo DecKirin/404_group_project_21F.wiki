@@ -1,6 +1,6 @@
+* AJAX documentation
 We use AJAX for updating the uploading image,create/edit posts, account related operation,
-
-AJAX for uploading Images 
+** AJAX for uploading Images 
 
 #+BEGIN_SRC javascript
         function upload_img() {
@@ -27,7 +27,7 @@ AJAX for uploading Images
         }
 #+END_SRC
 
-AJAX for edit/create posts
+** AJAX for edit/create posts
 #+BEGIN_SRC javascript
      function edit_post() {
         var title1 = $("#title").val();
@@ -111,7 +111,7 @@ AJAX for edit/create posts
     }
 #+END_SRC
 
-AJAX for profile
+** AJAX for profile
 
 #+BEGIN_SRC javascript
 $("#btn_edit_profile").on("click", function () {
@@ -229,7 +229,7 @@ $("#btn_edit_profile").on("click", function () {
 
 #+END_SRC
 
-AJAX for login
+** AJAX for login
 #+BEGIN_SRC javascript
 $("#btnlogin").on("click", function () {
     var csrftoken = jQuery("[name=csrfmiddlewaretoken]").val();
@@ -272,7 +272,7 @@ $("#btnlogin").on("click", function () {
 
 #+END_SRC
 
-AJAX for register
+** AJAX for register
 #+BEGIN_SRC javascript
 $("#btnregister").on("click", function () {
     var Toast = Swal.mixin({
