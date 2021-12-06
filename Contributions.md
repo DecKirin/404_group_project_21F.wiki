@@ -12,3 +12,4 @@
 * ALL image AJAX/encoding implementation
 * ALL Image related view and function implementation
 * Provide help on some other functions
+* Documentation of AJAX
