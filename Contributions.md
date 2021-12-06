@@ -4,6 +4,7 @@
 * Provide main user interface
 * ALL of Admin implementation
 * ALL Remote Author related API
+* Provide Serializers, Base APIs
 * Provide help on most other functions
 ## Xiding Luo
 * Most Inbox View/Inbox API implementation
