@@ -12,7 +12,7 @@
 * ALL image AJAX/encoding implementation
 * ALL Image related view and function implementation
 * Provide help on some other functions
-* Documentation of AJAX
+* Documentation of AJAX，Project Demo video
 ## Junqi Zou
 * Like Post, create post, edit post, delete post interface and function implementation
 * Put Api method of Post
