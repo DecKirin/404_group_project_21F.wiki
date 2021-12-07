@@ -19,8 +19,9 @@
 * Share local and remote Post
 * Provide help on some other functions
 ## Lyuyang Wang
-* Comment remote Post, create post, edit post, delete post interface and function implementation
+* Comment remote Post, comment local Post, create post, edit post, delete post interface and function implementation
 * ALL post AJAX implementation
+* Remote Post display
 * Provide help on some other functions
 ## Qianqiu Zhang
 * Author's Follow, Follower Friends List
